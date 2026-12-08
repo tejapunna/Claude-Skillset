@@ -6,6 +6,7 @@
   "hostinger-reach": { "command": "npx", "args": ["--package=hostinger-api-mcp@latest", "hostinger-reach-mcp"], "env": { "HOSTINGER_API_TOKEN": "${HOSTINGER_API_TOKEN}" } },
   "next-devtools": { "command": "npx", "args": ["-y", "next-devtools-mcp@latest"] },
   "meta-ads": { "type": "http", "url": "https://mcp.facebook.com/ads" },
+  "kaggle": { "type": "http", "url": "https://www.kaggle.com/mcp", "headers": { "Authorization": "Bearer ${KAGGLE_API_TOKEN}" } },
   "filesystem": { "type": "stdio", "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "${HOME}"] },
   "mysql": { "type": "stdio", "command": "npx", "args": ["-y", "@benborla29/mcp-server-mysql"], "env": { "MYSQL_HOST": "${MYSQL_HOST}", "MYSQL_PORT": "${MYSQL_PORT}", "MYSQL_USER": "${MYSQL_USER}", "MYSQL_PASS": "${MYSQL_PASS}" } },
   "context7": { "command": "npx", "args": ["-y", "@upstash/context7-mcp@latest"], "env": { "CONTEXT7_API_KEY": "${CONTEXT7_API_KEY}" } },

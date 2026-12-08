@@ -4,9 +4,9 @@
 
 **My complete Claude Code setup: plugins, skills, MCP servers, agents and commands, installed with one command.**
 
-![Plugins](https://img.shields.io/badge/plugins-11-7c3aed?style=flat-square)
+![Plugins](https://img.shields.io/badge/plugins-14-7c3aed?style=flat-square)
 ![Skills](https://img.shields.io/badge/skills-140%2B-2563eb?style=flat-square)
-![MCP servers](https://img.shields.io/badge/MCP_servers-18-059669?style=flat-square)
+![MCP servers](https://img.shields.io/badge/MCP_servers-19-059669?style=flat-square)
 ![Agents](https://img.shields.io/badge/agents-35-d97706?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-475569?style=flat-square)
 
@@ -53,13 +53,13 @@ Then restart Claude Code and run `/plugin` and `/mcp` to see everything.
 
 | | Count | Where it comes from |
 |---|---:|---|
-| 🔌 **Plugins** | 11 | 7 GitHub plugin marketplaces |
-| 🧠 **Skills from GitHub** | 34 | Installed with the [`skills`](https://github.com/vercel-labs/skills) CLI |
+| 🔌 **Plugins** | 14 | 8 GitHub plugin marketplaces |
+| 🧠 **Skills from GitHub** | 35 | Installed with the [`skills`](https://github.com/vercel-labs/skills) CLI |
 | 📚 **Bundled skills** | 108 | Copied from [`claude/skills/`](claude/skills) |
 | 🤖 **Agents** | 35 | Copied from [`claude/agents/`](claude/agents) |
 | ⌨️ **Slash commands** | 70+ | Copied from [`claude/commands/`](claude/commands) |
 | 📏 **Rules** | 10 packs | Copied from [`claude/rules/`](claude/rules) |
-| 🔗 **MCP servers** | 18 | Defined in [`mcp-servers.json`](mcp-servers.json) |
+| 🔗 **MCP servers** | 19 | Defined in [`mcp-servers.json`](mcp-servers.json) |
 
 Plugins also bring their own skills (for example docx, pdf, pptx and xlsx from `example-skills`), so the total is well over 140.
 
@@ -74,6 +74,7 @@ This repo contains **no secrets**. Some MCP servers need a key. Set the ones you
 | `HOSTINGER_API_TOKEN` | hostinger-hosting, -domains, -dns, -billing, -reach |
 | `CONTEXT7_API_KEY` | context7 |
 | `APIFY_TOKEN` | apify |
+| `KAGGLE_API_TOKEN` | kaggle |
 | `MYSQL_HOST` `MYSQL_PORT` `MYSQL_USER` `MYSQL_PASS` | mysql |
 
 <details>
@@ -119,6 +120,9 @@ Skipped one? Set it and run the installer again, or put the value straight into 
 | **code-simplifier** | Simplifies and cleans recently changed code | anthropics/claude-plugins-official |
 | **postman** | API design, testing, mocking and monitoring | anthropics/claude-plugins-official |
 | **vercel** | Deploys, env vars, AI SDK, Next.js guidance | anthropics/claude-plugins-official |
+| **mattpocock-skills** | TDD, bug diagnosis, code review, domain modeling and PR writing | anthropics/claude-plugins-official |
+| **rust-analyzer-lsp** | Rust code intelligence (needs `rust-analyzer` on your PATH) | anthropics/claude-plugins-official |
+| **egm** | Multi-agent document review (structure, style, design, readiness) | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
 | **remember** | Memory across sessions (installed, off by default) | anthropics/claude-plugins-official |
 | **example-skills** | Anthropic's skills: docx, pdf, pptx, xlsx, canvas, MCP builder and more | [anthropics/skills](https://github.com/anthropics/skills) |
 | **terrashark** | Terraform expertise | [LukasNiessen/terrashark](https://github.com/LukasNiessen/terrashark) |
@@ -129,7 +133,7 @@ Skipped one? Set it and run the installer again, or put the value straight into 
 
 ## 🧠 Skills
 
-### From GitHub (34)
+### From GitHub (35)
 
 <details>
 <summary><b>🎞️ Animation and design</b> · <a href="https://github.com/emilkowalski/skill">emilkowalski/skill</a> (15)</summary>
@@ -146,10 +150,11 @@ planetscale-autonomous-execution-mode · planetscale-best-practices-matrix · pl
 </details>
 
 <details>
-<summary><b>🧩 Other</b> (4)</summary>
+<summary><b>🧩 Other</b> (5)</summary>
 
 | Skill | Source |
 |---|---|
+| security-audit | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | shadcn | [shadcn/ui](https://github.com/shadcn/ui) |
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
@@ -221,6 +226,8 @@ These aren't installed by the script. Add them yourself if you want them:
 |---|---|
 | [get-shit-done](https://github.com/gsd-build/get-shit-done) | `npx get-shit-done-cc@latest` |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | See the project README |
+| [claude-red](https://github.com/SnailSploit/claude-red) | Offensive-security skills. Run its `install.sh` |
+| raea + [video-decompiler](https://github.com/JimGHTB12/video-decompiler) | Video and 3D from code. Both come with the raea CLI |
 
 ---
 
@@ -271,6 +278,7 @@ These aren't installed by the script. Add them yourself if you want them:
 | **apify** | Web scraping with Apify Actors | `APIFY_TOKEN` |
 | **mysql** | Query a MySQL database | `MYSQL_*` |
 | **meta-ads** | Meta Ads (signs in through your browser) | – |
+| **kaggle** | Kaggle datasets, competitions, models and notebooks | `KAGGLE_API_TOKEN` |
 | **hostinger-hosting** | Hosting, sites and deploys | `HOSTINGER_API_TOKEN` |
 | **hostinger-domains** | Domain management | `HOSTINGER_API_TOKEN` |
 | **hostinger-dns** | DNS records | `HOSTINGER_API_TOKEN` |

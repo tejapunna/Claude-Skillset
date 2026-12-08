@@ -27,6 +27,7 @@ const marketplaces = [
   'LukasNiessen/terrashark',
   'latent-spaces/brag',
   'kaankiziltug/logo-design-skill',
+  'google/elephant-goldfish-model',
 ];
 
 const plugins = [
@@ -40,6 +41,9 @@ const plugins = [
   'brag@brag',
   'logo-design@logo-design-skill',
   'vercel@claude-plugins-official',
+  'mattpocock-skills@claude-plugins-official',
+  'rust-analyzer-lsp@claude-plugins-official',
+  'egm@egm',
   'remember@claude-plugins-official',
 ];
 
@@ -51,6 +55,7 @@ const skillSources = {
   'elithrar/dotfiles': ['animated-sprites'],
   'nextlevelbuilder/ui-ux-pro-max-skill': ['ui-ux-pro-max'],
   'shadcn/ui': ['shadcn'],
+  'cloudflare/security-audit-skill': ['security-audit'],
 };
 
 console.log('\n== Plugins ==');
